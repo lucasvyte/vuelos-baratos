@@ -1,12 +1,74 @@
 {
- "updated": "2026-12-05T08:05:32.119Z",
- "checked": "2026-12-05T08:05:32.119Z",
+ "updated": "2026-12-05T18:13:24.241Z",
+ "checked": "2026-12-05T18:13:24.241Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
+   "title": "Excelentes Paquetes a Maragogi 🏖️ a partir de U$D 484🔥 Vuelos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "LATAM",
+   "precio": {
+    "cur": "USD",
+    "amount": 484
+   },
+   "at": "2026-12-05T15:00:00.000Z",
+   "seen": "2026-12-05T18:13:24.241Z"
+  },
+  {
+   "id": "2026-12-vuelos-a-recife-directos-desde-buenos-aires-ideales-para-visitar-maragogi-y-porto-de-galinhas-latam-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-recife-directos-desde-buenos-aires-ideales-para-visitar-maragogi-y-porto-de-galinhas-latam-rt-p.html",
+   "title": "Vuelos a Recife a partir de U$D 413 😯 Directos desde Buenos Aires ¡Ideales para visitar Maragogi y Porto de Galinhas 🏖️ !",
+   "tipo": "vuelo",
+   "aerolinea": "LATAM",
+   "precio": {
+    "cur": "USD",
+    "amount": 413
+   },
+   "at": "2026-12-05T14:30:00.000Z",
+   "seen": "2026-12-05T18:13:24.241Z"
+  },
+  {
+   "id": "2026-12-hoteles-all-inclusive-en-aruba-con-descuento-y-cuotas-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-aruba-con-descuento-y-cuotas-ho-p.html",
+   "title": "Hoteles All Inclusive 5 ⭐ en Aruba 🏝️ con 45 % de descuento y opciones en hasta 3 cuotas",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-05T14:04:00.000Z",
+   "seen": "2026-12-05T18:13:24.241Z"
+  },
+  {
+   "id": "2026-12-hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
+   "title": "¡Hermoso! Paquetes a Bayahibe 🌴 a partir de U$D 1.068🔥 Hotel All Inclusive + Vuelos Directos -por persona en base triple- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 1068
+   },
+   "at": "2026-12-05T13:30:00.000Z",
+   "seen": "2026-12-05T18:13:24.241Z"
+  },
+  {
+   "id": "2026-12-europa-en-primavera-vuelos-a-barcelona-con-carry-on-desde-buenos-aires-air-france-klm-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/europa-en-primavera-vuelos-a-barcelona-con-carry-on-desde-buenos-aires-air-france-klm-rt-p.html",
+   "title": "¡Europa en Primavera! 🪷 Vuelos a Barcelona a partir de U$D 972 Promociones Aéreas",
+   "tipo": "vuelo",
+   "aerolinea": "Air France",
+   "precio": {
+    "cur": "USD",
+    "amount": 972
+   },
+   "at": "2026-12-05T13:00:00.000Z",
+   "seen": "2026-12-05T18:13:24.241Z"
+  },
   {
    "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
    "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
@@ -957,68 +1019,6 @@
    },
    "at": "2026-12-02T13:00:00.000Z",
    "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-grand-palladium-imbassai-all-inclusive-tiene-hasta-off-descuento-en-un-pago-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-tiene-hasta-off-descuento-en-un-pago-ho-p.html",
-   "title": "Grand Palladium Imbassaí All Inclusive tiene hasta 40% Off + descuento en un pago 🤯",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-02T12:20:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-preciazo-al-caribe-vuelos-a-cancun-con-carry-on-desde-buenos-aires-aeromexico-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/preciazo-al-caribe-vuelos-a-cancun-con-carry-on-desde-buenos-aires-aeromexico-rt-p.html",
-   "title": "¡¡Preciazo al Caribe!! ✈️ Vuelos a Cancún a partir de U$D 608 🔥",
-   "tipo": "vuelo",
-   "aerolinea": "Aeroméxico",
-   "precio": {
-    "cur": "USD",
-    "amount": 608
-   },
-   "at": "2026-12-01T20:30:00.000Z",
-   "seen": "2026-12-02T03:08:25.892Z"
-  },
-  {
-   "id": "2026-12-hoteles-en-rio-cadena-windsor-con-off-cupon-rionegro-descuento-con-medios-de-pago-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-rio-cadena-windsor-con-off-cupon-rionegro-descuento-con-medios-de-pago-ho-p.html",
-   "title": "Hoteles en Río! Cadena Windsor con hasta U$D 300 Off: cupón RIONEGRO 🔥 + descuento con medios de pago",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 300
-   },
-   "at": "2026-12-01T20:15:00.000Z",
-   "seen": "2026-12-02T03:08:25.892Z"
-  },
-  {
-   "id": "2026-12-vuelos-directos-a-rio-de-janeiro-desde-buenos-aires-en-lindas-fechas-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-rio-de-janeiro-desde-buenos-aires-en-lindas-fechas-jetsmart-rt-p.html",
-   "title": "¡YENDOO! 😎 Vuelos Directos a Río de Janeiro a partir de U$D 282 🩴🍋‍🟩",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 282
-   },
-   "at": "2026-12-01T20:00:00.000Z",
-   "seen": "2026-12-02T03:08:25.892Z"
-  },
-  {
-   "id": "2026-12-lisboa-madrid-desde-buenos-aires-con-carry-on-md-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/lisboa-madrid-desde-buenos-aires-con-carry-on-md-p.html",
-   "title": "Lisboa + Madrid a partir de U$D 1.120 desde Buenos Aires con Carry On 🛄🌍",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 1120
-   },
-   "at": "2026-12-01T19:30:00.000Z",
-   "seen": "2026-12-02T03:08:25.892Z"
   }
  ]
 }
