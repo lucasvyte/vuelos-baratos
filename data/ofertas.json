@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-06T07:51:46.509Z",
- "checked": "2026-12-06T07:51:46.509Z",
+ "updated": "2026-12-06T18:01:12.142Z",
+ "checked": "2026-12-06T18:01:12.142Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-espectacular-lisboa-desde-bs-as-gol-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/espectacular-lisboa-desde-bs-as-gol-rt-p.html",
+   "title": "Espectacular Lisboa a partir de U$D 721 🔥🔥🔥 desde Aeroparque",
+   "tipo": "vuelo",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 721
+   },
+   "at": "2026-12-06T14:39:06.000Z",
+   "seen": "2026-12-06T18:01:12.142Z"
+  },
   {
    "id": "2026-12-excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p",
    "url": "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-latam-pa-p.html",
@@ -1005,19 +1018,6 @@
     "amount": 481
    },
    "at": "2026-12-02T13:15:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-a-emitir-vuelos-directos-a-madrid-con-carry-on-y-en-primavera-europea-desde-buenos-aires-iberia-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/a-emitir-vuelos-directos-a-madrid-con-carry-on-y-en-primavera-europea-desde-buenos-aires-iberia-rt-p.html",
-   "title": "¡A emitir! 🚨 Vuelos Directos a Madrid con carry on y en Primavera europea 🌼 a partir de U$D 946 desde Buenos Aires",
-   "tipo": "vuelo",
-   "aerolinea": "Iberia",
-   "precio": {
-    "cur": "USD",
-    "amount": 946
-   },
-   "at": "2026-12-02T13:00:00.000Z",
    "seen": "2026-12-04T15:06:29.800Z"
   }
  ]
