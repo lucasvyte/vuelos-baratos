@@ -1,12 +1,48 @@
 {
- "updated": "2026-12-06T18:01:12.142Z",
- "checked": "2026-12-06T18:01:12.142Z",
+ "updated": "2026-12-07T00:25:08.269Z",
+ "checked": "2026-12-07T00:25:08.269Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-je",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-jetsmart-pa-p.html",
+   "title": "Paquetes a Porto de Galinhas 🏖️ a partir de U$D 496 🔥 Vuelos y Hotel ¿Con Desayuno o Media Pensión? Elegí la opción que más te guste 😉",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 496
+   },
+   "at": "2026-12-06T21:00:00.000Z",
+   "seen": "2026-12-07T00:25:08.269Z"
+  },
+  {
+   "id": "2026-12-cuotas-sin-interes-en-la-asistencia-al-viajero-mas-completa-para-tus-proximos-viajes-av-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/cuotas-sin-interes-en-la-asistencia-al-viajero-mas-completa-para-tus-proximos-viajes-av-p.html",
+   "title": "Hasta 60 % OFF + 20 % Extra + 3 Cuotas sin Interés en la Asistencia al Viajero más completa ✈️ para tus próximos viajes",
+   "tipo": "asistencia",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-06T20:30:00.000Z",
+   "seen": "2026-12-07T00:25:08.269Z"
+  },
+  {
+   "id": "2026-12-escapada-a-florianopolis-vuelos-directos-desde-aeroparque-jetsmart-gol-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/escapada-a-florianopolis-vuelos-directos-desde-aeroparque-jetsmart-gol-rt-p.html",
+   "title": "Escapada a Florianópolis 🔥 Vuelos Directos a partir de U$D 264",
+   "tipo": "vuelo",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 264
+   },
+   "at": "2026-12-06T20:00:00.000Z",
+   "seen": "2026-12-07T00:25:08.269Z"
+  },
   {
    "id": "2026-12-espectacular-lisboa-desde-bs-as-gol-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/espectacular-lisboa-desde-bs-as-gol-rt-p.html",
@@ -979,45 +1015,6 @@
     "amount": 143
    },
    "at": "2026-12-02T14:29:52.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-hermoso-mabu-thermas-resort-con-playa-artificial-en-cataratas-con-opciones-de-media-pension-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hermoso-mabu-thermas-resort-con-playa-artificial-en-cataratas-con-opciones-de-media-pension-ho-p.html",
-   "title": "¡Hermoso! Mabu Thermas Resort 5 ⭐ ¡Con Playa artificial! en Cataratas desde U$D 140 con opciones de Media Pensión",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 140
-   },
-   "at": "2026-12-02T14:15:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-camboriu-en-verano-paquetes-hotel-con-desayuno-vuelos-desde-buenos-aires-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/camboriu-en-verano-paquetes-hotel-con-desayuno-vuelos-desde-buenos-aires-jetsmart-pa-p.html",
-   "title": "Camboriú en Verano 😎 Paquetes a partir de U$D 364 ❤️‍🔥 Hotel con Desayuno + Vuelos desde Buenos Aires, por persona en base doble ¡También en base triple, cuá…",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 364
-   },
-   "at": "2026-12-02T13:45:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-tremendos-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-l-pa-p.html",
-   "title": "Tremendos Paquetes a Porto de Galinhas 🏖️ a partir de U$D 481 🔥 Vuelos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 481
-   },
-   "at": "2026-12-02T13:15:00.000Z",
    "seen": "2026-12-04T15:06:29.800Z"
   }
  ]
