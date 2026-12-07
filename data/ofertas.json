@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-07T00:25:08.269Z",
- "checked": "2026-12-07T00:25:08.269Z",
+ "updated": "2026-12-07T13:53:04.686Z",
+ "checked": "2026-12-07T13:53:04.686Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
+   "title": "Paquetazos a Búzios 🤩 a partir de U$D 333 🔥 Vuelos Directos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 333
+   },
+   "at": "2026-12-07T13:30:00.000Z",
+   "seen": "2026-12-07T13:53:04.686Z"
+  },
   {
    "id": "2026-12-paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-je",
    "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-y-hotel-con-desayuno-o-media-pension-elegi-la-opcion-que-mas-te-guste-gol-jetsmart-pa-p.html",
@@ -1002,19 +1015,6 @@
     "amount": 1068
    },
    "at": "2026-12-02T14:30:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-reserva-tus-tickets-para-disney-orlando-entra-a-los-parque-ac-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/reserva-tus-tickets-para-disney-orlando-entra-a-los-parque-ac-p.html",
-   "title": "Reserva tus Tickets 2027 para Disney Orlando 🎫 a partir de U$D 143 por día y entrá a los 4 parques 🏰",
-   "tipo": "actividad",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 143
-   },
-   "at": "2026-12-02T14:29:52.000Z",
    "seen": "2026-12-04T15:06:29.800Z"
   }
  ]
