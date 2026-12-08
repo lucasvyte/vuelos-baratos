@@ -1,12 +1,74 @@
 {
- "updated": "2026-12-07T13:53:04.686Z",
- "checked": "2026-12-07T13:53:04.686Z",
+ "updated": "2026-12-08T04:29:47.527Z",
+ "checked": "2026-12-08T04:29:47.527Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
+   "title": "Fin de año en La Costa 🎆 Hoteles en Mar del Plata 🗓️ ¡Tienen hasta 12 cuotas sin interés!",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-07T16:39:00.000Z",
+   "seen": "2026-12-08T04:29:47.527Z"
+  },
+  {
+   "id": "2026-12-bajaron-los-precios-directos-a-rio-de-janeiro-desde-bs-as-con-opciones-en-cuotas-gol-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajaron-los-precios-directos-a-rio-de-janeiro-desde-bs-as-con-opciones-en-cuotas-gol-rt-p.html",
+   "title": "¡Bajaron los Precios! ✈️ Directos a Río de Janeiro 😎 a partir de U$D 270 desde Bs. As. con opciones en Cuotas",
+   "tipo": "vuelo",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 270
+   },
+   "at": "2026-12-07T16:02:00.000Z",
+   "seen": "2026-12-08T04:29:47.527Z"
+  },
+  {
+   "id": "2026-12-planazo-madrid-con-carry-on-desde-buenos-aires-latam-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/planazo-madrid-con-carry-on-desde-buenos-aires-latam-rt-p.html",
+   "title": "¡Planazo! 💥 MADRID a partir de U$D 880 con Carry On desde Buenos Aires 🔥🔥",
+   "tipo": "vuelo",
+   "aerolinea": "LATAM",
+   "precio": {
+    "cur": "USD",
+    "amount": 880
+   },
+   "at": "2026-12-07T14:58:00.000Z",
+   "seen": "2026-12-08T04:29:47.527Z"
+  },
+  {
+   "id": "2026-12-excelente-orlando-con-carry-on-sacalo-hasta-en-cuotas-copa-delta-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/excelente-orlando-con-carry-on-sacalo-hasta-en-cuotas-copa-delta-rt-p.html",
+   "title": "Lindos Vuelos a Orlando 🎢 a partir de U$D 756 con Equipaje en Bodega ✈️",
+   "tipo": "vuelo",
+   "aerolinea": "Copa",
+   "precio": {
+    "cur": "USD",
+    "amount": 756
+   },
+   "at": "2026-12-07T14:30:00.000Z",
+   "seen": "2026-12-08T04:29:47.527Z"
+  },
+  {
+   "id": "2026-12-hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-copacabana-rio-de-janeiro-con-desayuno-y-opciones-en-cuotas-ho-p-6.html",
+   "title": "Hoteles en Copacabana 🛎️ Río de Janeiro desde U$D 90 con desayuno y opciones en cuotas 𓆉",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 90
+   },
+   "at": "2026-12-07T14:04:00.000Z",
+   "seen": "2026-12-08T04:29:47.527Z"
+  },
   {
    "id": "2026-12-paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p",
    "url": "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
@@ -951,71 +1013,6 @@
    },
    "at": "2026-12-02T16:40:00.000Z",
    "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-caribe-sin-sargazo-paquetes-a-aruba-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/caribe-sin-sargazo-paquetes-a-aruba-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
-   "title": "¡Caribe sin Sargazo! Paquetes a Aruba 🦩 a partir de U$D 992 🔥 Vuelos con Carry on y Alojamiento -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 992
-   },
-   "at": "2026-12-02T16:00:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-increible-vuelos-a-montreal-desde-buenos-aires-arajet-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/increible-vuelos-a-montreal-desde-buenos-aires-arajet-rt-p.html",
-   "title": "¡Increíble! Vuelos a Montreal 🍁 a partir de U$D 900 🔥 desde Buenos Aires",
-   "tipo": "vuelo",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 900
-   },
-   "at": "2026-12-02T15:33:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-esta-es-la-mejor-asistencia-al-viajero-para-ir-a-brasil-este-verano-aprovecha-el-doble-descuento-y-en-cuotas-sin",
-   "url": "https://promociones-aereas.com.ar/2026/12/esta-es-la-mejor-asistencia-al-viajero-para-ir-a-brasil-este-verano-aprovecha-el-doble-descuento-y-en-cuotas-sin-interes-av.html",
-   "title": "Esta es la Mejor Asistencia al Viajero para ir a Brasil este verano 🌞 Aprovechá el doble descuento a partir de AR$ 12.323 por día y en Cuotas sin Interés 🚑",
-   "tipo": "asistencia",
-   "aerolinea": "",
-   "precio": {
-    "cur": "ARS",
-    "amount": 12323
-   },
-   "at": "2026-12-02T15:00:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-interesante-vuelos-a-miami-con-equipaje-despachado-en-primavera-de-alla-desde-buenos-aires-boliviana-de-aviacion",
-   "url": "https://promociones-aereas.com.ar/2026/12/interesante-vuelos-a-miami-con-equipaje-despachado-en-primavera-de-alla-desde-buenos-aires-boliviana-de-aviacion-rt-p.html",
-   "title": "¡Interesante! 🤩 Vuelos a Miami 🌴 a partir de U$D 811 con Equipaje 23kg",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 811
-   },
-   "at": "2026-12-02T14:40:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-al-caribe-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/al-caribe-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
-   "title": "¡Al Caribe ✈️ ! Paquetes a Bayahibe 🌴 a partir de U$D 1.068🔥 Hotel All Inclusive + Vuelos Directos -por persona en base triple- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 1068
-   },
-   "at": "2026-12-02T14:30:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
   }
  ]
 }
