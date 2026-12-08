@@ -1,12 +1,74 @@
 {
- "updated": "2026-12-08T04:29:47.527Z",
- "checked": "2026-12-08T04:29:47.527Z",
+ "updated": "2026-12-08T18:50:22.273Z",
+ "checked": "2026-12-08T18:50:22.273Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p.html",
+   "title": "¡Hoteles RIU All Inclusive en Punta Cana con Hasta 50% Off ! 🌴 desde U$D 280 por noche en cuotas y tarifa flexible",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 280
+   },
+   "at": "2026-12-08T15:02:00.000Z",
+   "seen": "2026-12-08T18:50:22.273Z"
+  },
+  {
+   "id": "2026-12-mas-cupos-de-la-promo-de-asistencia-al-viajero",
+   "url": "https://promociones-aereas.com.ar/2026/12/mas-cupos-de-la-promo-de-asistencia-al-viajero.html",
+   "title": "Más Cupos de la Promo de Asistencia al Viajero para Conseguir Hasta 60 % OFF + 20 % Extra + 3 Cuotas sin Interés",
+   "tipo": "otro",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-08T14:30:00.000Z",
+   "seen": "2026-12-08T18:50:22.273Z"
+  },
+  {
+   "id": "2026-12-paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetazos-a-buzios-desde-bs-as-por-persona-en-base-doble-gol-jetsmart.html",
+   "title": "Paquetazos a Búzios 🤩 a partir de U$D 333 🔥 desde Bs. As. -por persona en base doble-",
+   "tipo": "otro",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 333
+   },
+   "at": "2026-12-08T14:01:00.000Z",
+   "seen": "2026-12-08T18:50:22.273Z"
+  },
+  {
+   "id": "2026-12-vuelos-a-orlando-cn-carry-on-se-puede-pagar-en-hasta-en-cuotas-copa-airlines",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-orlando-cn-carry-on-se-puede-pagar-en-hasta-en-cuotas-copa-airlines.html",
+   "title": "Vuelos a Orlando 🎢 a partir de U$D 756 con Carry-on ✈️ ¡Se puede pagar en hasta en 3 Cuotas!",
+   "tipo": "otro",
+   "aerolinea": "Copa",
+   "precio": {
+    "cur": "USD",
+    "amount": 756
+   },
+   "at": "2026-12-08T13:30:00.000Z",
+   "seen": "2026-12-08T18:50:22.273Z"
+  },
+  {
+   "id": "2026-12-madrid-desde-bs-as-con-carry-on-latam",
+   "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-bs-as-con-carry-on-latam.html",
+   "title": "Madrid a partir de U$D 880 desde Bs. As. con Carry On",
+   "tipo": "otro",
+   "aerolinea": "LATAM",
+   "precio": {
+    "cur": "USD",
+    "amount": 880
+   },
+   "at": "2026-12-08T13:01:00.000Z",
+   "seen": "2026-12-08T18:50:22.273Z"
+  },
   {
    "id": "2026-12-fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p",
    "url": "https://promociones-aereas.com.ar/2026/12/fin-de-ano-en-la-costa-hoteles-en-mar-del-plata-tienen-cuotas-ho-p.html",
@@ -950,68 +1012,6 @@
     "amount": 343
    },
    "at": "2026-12-02T18:15:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-vuelos-directos-hotel-desde-buenos-aires-aerolineas-argentinas-jetsmart-pa-p.html",
-   "title": "Paquetes a Arraial Do Cabo 🪸 a partir de U$D 387 🔥 Vuelos Directos + Hotel -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 387
-   },
-   "at": "2026-12-02T18:00:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-brasil-y-las-tarifas-mas-baratas-que-hay-en-natal-maceio-o-porto-de-galinhas-ho-p.html",
-   "title": "Hoteles All Inclusive en Brasil 🍹 y las tarifas más baratas que hay en Natal, Maceió o Porto de Galinhas 🧐",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-02T17:28:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-colombia-te-espera-paquetes-a-santa-marta-vuelos-con-carry-on-hotel-con-desayuno-desde-buenos-aires-copa-airline",
-   "url": "https://promociones-aereas.com.ar/2026/12/colombia-te-espera-paquetes-a-santa-marta-vuelos-con-carry-on-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
-   "title": "¡Colombia te espera 🏖️ ! Paquetes a Santa Marta a partir de U$D 571 🔥 Vuelos con Carry on + Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "Copa",
-   "precio": {
-    "cur": "USD",
-    "amount": 571
-   },
-   "at": "2026-12-02T17:15:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-vuelos-directos-florianopolis-en-enero-y-con-opciones-en-cuotas-desde-bs-as-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-directos-florianopolis-en-enero-y-con-opciones-en-cuotas-desde-bs-as-jetsmart-rt-p.html",
-   "title": "¿Quiiii? 🏖️ Vuelos Florianópolis 🔥 a partir de U$D 196🔥 DIRECTOS",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 196
-   },
-   "at": "2026-12-02T17:00:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-vuelos-a-orlando-con-carry-on-desde-buenos-aires-hasta-en-tres-cuotas-american-airlines-delta-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-orlando-con-carry-on-desde-buenos-aires-hasta-en-tres-cuotas-american-airlines-delta-rt-p.html",
-   "title": "¡Esaa! 💥 Vuelos a Orlando a partir de U$D 744 con Carry On ✈️",
-   "tipo": "vuelo",
-   "aerolinea": "American Airlines",
-   "precio": {
-    "cur": "USD",
-    "amount": 744
-   },
-   "at": "2026-12-02T16:40:00.000Z",
    "seen": "2026-12-03T02:43:18.579Z"
   }
  ]
