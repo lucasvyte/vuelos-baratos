@@ -1,12 +1,263 @@
 {
- "updated": "2026-12-09T05:56:52.245Z",
- "checked": "2026-12-09T05:56:52.245Z",
+ "updated": "2026-12-09T21:25:20.835Z",
+ "checked": "2026-12-09T21:25:20.835Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-caribe-colombiano-y-tayrona-vuelos-a-santa-marta-en-tres-cuotas-copa-airlines-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/caribe-colombiano-y-tayrona-vuelos-a-santa-marta-en-tres-cuotas-copa-airlines-rt-p.html",
+   "title": "Tayrona: 🐠 Vuelos a Santa Marta en 3 Cuotas a partir de U$D 188 por mes",
+   "tipo": "vuelo",
+   "aerolinea": "Copa",
+   "precio": {
+    "cur": "USD",
+    "amount": 188
+   },
+   "at": "2026-12-09T20:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-all-inclusive-en-maragogi-tienen-en-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/all-inclusive-en-maragogi-tienen-en-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
+   "title": "All Inclusive en Maragogi 🌴 tienen en hasta 3 cuotas y tarifa flexible para completar los vuelos a Recife 🏖️",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-09T20:02:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-sin-excusas-vuelos-a-barcelona-en-primavera-con-carry-on-y-hasta-en-seis-cuotas-klm-air-france-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/sin-excusas-vuelos-a-barcelona-en-primavera-con-carry-on-y-hasta-en-seis-cuotas-klm-air-france-rt-p.html",
+   "title": "¡Sin excusas! Barcelona en Primavera a partir de U$D 969 🔥Promociones Aéreas",
+   "tipo": "vuelo",
+   "aerolinea": "Air France",
+   "precio": {
+    "cur": "USD",
+    "amount": 969
+   },
+   "at": "2026-12-09T19:40:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-bajo-madrid-vuelos-desde-aeroparque-avianca",
+   "url": "https://promociones-aereas.com.ar/2026/12/bajo-madrid-vuelos-desde-aeroparque-avianca.html",
+   "title": "Bajó Madrid: Vuelos a partir de U$D 843 desde Aeroparque",
+   "tipo": "otro",
+   "aerolinea": "Avianca",
+   "precio": {
+    "cur": "USD",
+    "amount": 843
+   },
+   "at": "2026-12-09T19:35:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-excelentes-paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-tamandare-vuelos-directos-y-alojamiento-desde-buenos-aires-jetsmart-pa-p.html",
+   "title": "Excelentes Paquetes a Tamandaré 🏖️ a partir de U$D 488 🔥 Vuelos Directos y Alojamiento -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 488
+   },
+   "at": "2026-12-09T19:15:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-hotel-llao-llao-resort-golf-spa-en-bariloche-tiene-descuento-en-un-pago-con-desayuno-buffet-y-tarifa-flexible-ho",
+   "url": "https://promociones-aereas.com.ar/2026/12/hotel-llao-llao-resort-golf-spa-en-bariloche-tiene-descuento-en-un-pago-con-desayuno-buffet-y-tarifa-flexible-ho-p-3.html",
+   "title": "Hotel Llao Llao Resort en Bariloche 🧖‍♀️ tiene descuento en un pago con Desayuno y tarifa flexible desde AR$ 376.600 ☕",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "ARS",
+    "amount": 376600
+   },
+   "at": "2026-12-09T19:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-vacaciones-en-rio-vuelos-directos-con-carry-on-desde-aeroparque-en-lindas-fechas-gol-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/vacaciones-en-rio-vuelos-directos-con-carry-on-desde-aeroparque-en-lindas-fechas-gol-rt-p.html",
+   "title": "Vacaciones en Río 👙 Vuelos Directos a partir de U$D 280 🌴",
+   "tipo": "vuelo",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 280
+   },
+   "at": "2026-12-09T18:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-caribe-colombiano-paquetes-a-isla-de-san-andres-vuelos-y-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-",
+   "url": "https://promociones-aereas.com.ar/2026/12/caribe-colombiano-paquetes-a-isla-de-san-andres-vuelos-y-hotel-con-desayuno-desde-buenos-aires-copa-airlines-pa-p.html",
+   "title": "¡Caribe Colombiano! Paquetes a Isla de San Andrés 🏝️ a partir de U$D 779 🔥 Vuelos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "Copa",
+   "precio": {
+    "cur": "USD",
+    "amount": 779
+   },
+   "at": "2026-12-09T17:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-maceio-con-media-pension-hoteles-por-noche-para-dos-personas-ho-p-4",
+   "url": "https://promociones-aereas.com.ar/2026/12/maceio-con-media-pension-hoteles-por-noche-para-dos-personas-ho-p-4.html",
+   "title": "Maceió con Media Pensión 🌴 Hoteles 4 ⭐ desde U$D 116 🔥 por noche para dos personas",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 116
+   },
+   "at": "2026-12-09T17:17:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-verano-en-florianopolis-vuelos-directos-desde-buenos-aires-opciones-en-cuotas-jetsmart-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/verano-en-florianopolis-vuelos-directos-desde-buenos-aires-opciones-en-cuotas-jetsmart-rt-p.html",
+   "title": "Verano en Florianópolis 🌴 Vuelos Directos a partir de U$D 358",
+   "tipo": "vuelo",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 358
+   },
+   "at": "2026-12-09T17:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-florianopolis-te-espera-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/florianopolis-te-espera-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
+   "title": "¡Florianópolis 🏖️ te espera! Paquetes a partir de U$D 347 🔥Vuelos Directos y Hotel -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 347
+   },
+   "at": "2026-12-09T16:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-madrid-con-carry-on-desde-aeroparque-avianca-rt-p.html",
+   "title": "Madrid ✈️ a partir de U$D 860 desde Aeroparque",
+   "tipo": "vuelo",
+   "aerolinea": "Avianca",
+   "precio": {
+    "cur": "USD",
+    "amount": 860
+   },
+   "at": "2026-12-09T16:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-paquetes-a-natal-vuelos-directos-y-hotel-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-g",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-natal-vuelos-directos-y-hotel-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-jetsmart-pa-p.html",
+   "title": "Paquetes a Natal a partir de U$D 501 🔥 Vuelos Directos y Hotel ¿Desayuno, Media Pensión o con All Inclusive? Elegí la opción que mas te guste 😉 .",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 501
+   },
+   "at": "2026-12-09T15:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-contrata-tu-asistencia-al-viajero-anual-con-hasta-y-en-cuotas-sin-interes-av-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/contrata-tu-asistencia-al-viajero-anual-con-hasta-y-en-cuotas-sin-interes-av-p.html",
+   "title": "Contratá tu Asistencia al Viajero Anual con hasta 🤑 68 % OFF y en cuotas sin Interés 💳🩺",
+   "tipo": "asistencia",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-09T15:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p.html",
+   "title": "Paquetes a Punta Cana 🌴 a partir de U$D 1.059 🔥 Hotel All Inclusive y Vuelos Directos -por persona en base triple- Desde Buenos Aires .",
+   "tipo": "paquete",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 1059
+   },
+   "at": "2026-12-09T14:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-con-estos-mini-accesorios-vas-a-viajar-con-la-maxima-comodidad-m",
+   "url": "https://promociones-aereas.com.ar/2026/12/con-estos-mini-accesorios-vas-a-viajar-con-la-maxima-comodidad-m.html",
+   "title": "Con estos Mini accesorios vas a Viajar con la máxima comodidad 👇",
+   "tipo": "nota",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-09T14:07:12.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-planazo-vuelos-directos-a-punta-cana-en-seis-cuotas-desde-buenos-aires-arajet-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/planazo-vuelos-directos-a-punta-cana-en-seis-cuotas-desde-buenos-aires-arajet-rt-p.html",
+   "title": "¡PLANAZO! Vuelos Directos a Punta Cana a partir de U$D 613 🌴",
+   "tipo": "vuelo",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 613
+   },
+   "at": "2026-12-09T14:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-desde-buenos-aires-gol-pa-p.html",
+   "title": "Tremendos Paquetes a Arraial Do Cabo 🪸 a partir de U$D 337 🔥 Vuelos Directos + Alojamiento -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 337
+   },
+   "at": "2026-12-09T13:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-increible-vuelos-directos-a-miami-con-carry-on-y-con-opciones-en-cuotas-delta-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/increible-vuelos-directos-a-miami-con-carry-on-y-con-opciones-en-cuotas-delta-rt-p.html",
+   "title": "¡Increíblee! 🤩 Vuelos Directos a Miami a partir de U$D 709 con Carry On",
+   "tipo": "vuelo",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 709
+   },
+   "at": "2026-12-09T13:00:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
+  {
+   "id": "2026-12-muy-buenos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2",
+   "url": "https://promociones-aereas.com.ar/2026/12/muy-buenos-paquetes-a-maragogi-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-jetsmart-pa-p-2.html",
+   "title": "Muy Buenos Paquetes a Maragogi 🏖️ a partir de U$D 482🔥 Vuelos Directos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 482
+   },
+   "at": "2026-12-09T12:30:00.000Z",
+   "seen": "2026-12-09T21:25:20.835Z"
+  },
   {
    "id": "2026-12-madrid-desde-aeroparque-avianca-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
@@ -765,254 +1016,6 @@
    },
    "at": "2026-12-03T15:15:00.000Z",
    "seen": "2026-12-04T04:35:49.274Z"
-  },
-  {
-   "id": "2026-12-alquiler-de-autos-en-rio-de-janeiro-por-dia-tarifa-flexible-au-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/alquiler-de-autos-en-rio-de-janeiro-por-dia-tarifa-flexible-au-p.html",
-   "title": "Alquiler de Autos en Río de Janeiro a partir de U$D 20 por día 🚙 con tarifa flexible",
-   "tipo": "otro",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 20
-   },
-   "at": "2026-12-03T15:00:00.000Z",
-   "seen": "2026-12-04T04:35:49.274Z"
-  },
-  {
-   "id": "2026-12-paquetazos-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p-6",
-   "url": "https://promociones-aereas.com.ar/2026/12/paquetazos-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-arajet-pa-p-6.html",
-   "title": "Paquetazos a Punta Cana 🌴 a partir de U$D 895 🔥 Hotel All Inclusive y Vuelos Directos -por persona en base Cuádruple- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 895
-   },
-   "at": "2026-12-03T14:45:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes-av-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/conseguis-tu-asistencia-al-viajero-por-un-ano-y-en-cuotas-sin-interes-av-p.html",
-   "title": "¡Con U$D 120, conseguís tu Asistencia al Viajero por un Año y en Cuotas sin Interés! 🚑🫨",
-   "tipo": "asistencia",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 120
-   },
-   "at": "2026-12-03T14:30:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/la-reserva-virgin-lodge-en-primavera-con-balcon-y-en-cuotas-ho-p.html",
-   "title": "La Reserva Virgin Lodge en primavera 🌺 con balcón a la Selva Misionera 🌳 desde AR$ 163.000 y en cuotas 😱",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "ARS",
-    "amount": 163000
-   },
-   "at": "2026-12-03T14:15:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/multi-europeo-lisboa-madrid-desde-buenos-aires-con-carry-on-air-europa-latam-rt-p.html",
-   "title": "¡Multi Europeo! ✈️ Lisboa + Madrid a partir de U$D 1.124 desde Buenos Aires con Carry On",
-   "tipo": "vuelo",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 1124
-   },
-   "at": "2026-12-03T14:00:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-a-buzios-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
-   "title": "Tremendos a Búzios 🤩 a partir de U$D 334 🔥 Vuelos Directos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "GOL",
-   "precio": {
-    "cur": "USD",
-    "amount": 334
-   },
-   "at": "2026-12-03T13:45:13.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-ma",
-   "url": "https://promociones-aereas.com.ar/2026/12/maragogi-te-espera-paquetes-vuelos-y-hotel-con-desayuno-media-pension-o-con-all-inclusive-elegi-la-opcion-que-mas-te-guste-latam-pa-p.html",
-   "title": "¡Maragogi 🏖️ te espera! Paquetes a partir de U$D 486🔥 Vuelos y Hotel ¿Con Desayuno, Media Pensión o con All Inclusive? Elegí la opción que mas te guste 🤩",
-   "tipo": "paquete",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 486
-   },
-   "at": "2026-12-03T13:00:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-vuelos-baratos-a-miami-desde-aeroparque-opciones-en-cuotas-sky-airline-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-baratos-a-miami-desde-aeroparque-opciones-en-cuotas-sky-airline-rt-p.html",
-   "title": "Vuelos a Miami 🌴 a partir de U$D 687 desde Aeroparque ¡Hasta 3 Cuotas!",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 687
-   },
-   "at": "2026-12-03T12:30:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-maragogi-en-hasta-cuotas-y-tarifa-flexible-para-completar-los-vuelos-a-recife-ho-p.html",
-   "title": "Hoteles All Inclusive en Maragogi 🌴 en hasta 3 cuotas y tarifa flexible para completar los vuelos a Recife 🏖️",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-03T12:18:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-que-vuelos-a-lisboa-desde-cordoba-latam-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/que-vuelos-a-lisboa-desde-cordoba-latam-rt-p.html",
-   "title": "¡¿QUE?! 😮 Vuelos a Lisboa desde Córdoba a partir de U$D 866 🔥🔥",
-   "tipo": "vuelo",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 866
-   },
-   "at": "2026-12-03T12:00:00.000Z",
-   "seen": "2026-12-04T15:06:29.800Z"
-  },
-  {
-   "id": "2026-12-vuelos-a-miami-desde-cordoba-con-carry-on-y-entre-tres-o-seis-en-cuotas-delta-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-miami-desde-cordoba-con-carry-on-y-entre-tres-o-seis-en-cuotas-delta-rt-p.html",
-   "title": "¡Lindo! 🦩Vuelos a Miami desde Córdoba a partir de U$D 720",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 720
-   },
-   "at": "2026-12-02T20:30:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-visita-guiada-a-la-sagrada-familia-con-guia-acceso-a-las-torres-ac",
-   "url": "https://promociones-aereas.com.ar/2026/12/visita-guiada-a-la-sagrada-familia-con-guia-acceso-a-las-torres-ac.html",
-   "title": "Visita Guiada a la Sagrada Familia con Guía + Acceso a las torres ⛪",
-   "tipo": "actividad",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-02T20:15:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-el-hotel-mas-buscado-eagle-aruba-resort-off-y-cuotas-con-tarifa-flexible-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/el-hotel-mas-buscado-eagle-aruba-resort-off-y-cuotas-con-tarifa-flexible-ho-p.html",
-   "title": "¡El hotel más buscado! 🛌 Eagle Aruba Resort 🦩 tiene 15% Off y hasta 3 cuotas con tarifa flexible",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-02T20:02:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-viajes-maragogi-vuelos-directos-a-maceio-para-conocer-mas-del-caribe-brasileno-desde-buenos-aires-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/viajes-maragogi-vuelos-directos-a-maceio-para-conocer-mas-del-caribe-brasileno-desde-buenos-aires-jetsmart-rt-p.html",
-   "title": "¡Rumbo al Caribe brasileño! 🌊 Maceió Directo a partir de U$D 517",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 517
-   },
-   "at": "2026-12-02T19:40:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-rio-vuelos-directos-y-hotel-en-copacabana-con-desayuno-desde-buenos-aires-jetsmart-pa-p.html",
-   "title": "Excelentes Paquetes Rio 🪇 a partir de U$D 433 🔥 Vuelos Directos y Hotel en Copacabana con Desayuno (por persona en base doble) Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 433
-   },
-   "at": "2026-12-02T19:30:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-las-valijas-que-necesitas-para-tu-proximo-viaje-m",
-   "url": "https://promociones-aereas.com.ar/2026/12/las-valijas-que-necesitas-para-tu-proximo-viaje-m.html",
-   "title": "Las Valijas que necesitas para tu próximo viaje 🎒🧳",
-   "tipo": "nota",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-02T19:30:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-bombazo-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-jetsmart-pa-p-2",
-   "url": "https://promociones-aereas.com.ar/2026/12/bombazo-paquetes-a-natal-hotel-all-inclusive-y-vuelos-directos-desde-buenos-aires-jetsmart-pa-p-2.html",
-   "title": "¡Bombazo 💣 ! Paquetes a Natal 🏖️ a partir de U$D 924 ❤️‍🔥 Hotel All Inclusive y Vuelos Directos -por persona en base Triple- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 924
-   },
-   "at": "2026-12-02T19:00:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-roma-cuotas-o-super-recomendados-con-muy-buena-ubicacion-ho-p.html",
-   "title": "Hoteles 4 ⭐ en Roma desde U$D 110 🏟 en hasta 3 cuotas o super recomendados con muy buena ubicación",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 110
-   },
-   "at": "2026-12-02T18:45:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/madrid-roma-desde-buenos-aires-con-carry-on-tramos-directos-md-p.html",
-   "title": "Madrid + Roma a partir de U$D 1.172 desde Buenos Aires con Carry On y 2 de 3 tramos directos 🎉🥳",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 1172
-   },
-   "at": "2026-12-02T18:40:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-a-aruba-directos-carry-on-hasta-en-6-cuotas-aerolineas-argentinas-copa-airlines-rt-p.html",
-   "title": "Excelente 🥥 Vuelos a Aruba DIRECTOS a partir de U$D 749",
-   "tipo": "vuelo",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 749
-   },
-   "at": "2026-12-02T18:30:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
   }
  ]
 }
