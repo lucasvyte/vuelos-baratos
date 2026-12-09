@@ -1,12 +1,25 @@
 {
- "updated": "2026-12-08T18:50:22.273Z",
- "checked": "2026-12-08T18:50:22.273Z",
+ "updated": "2026-12-09T05:56:52.245Z",
+ "checked": "2026-12-09T05:56:52.245Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-madrid-desde-aeroparque-avianca-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-aeroparque-avianca-rt-p.html",
+   "title": "Madrid a partir de U$D 843 desde Aeroparque",
+   "tipo": "vuelo",
+   "aerolinea": "Avianca",
+   "precio": {
+    "cur": "USD",
+    "amount": 843
+   },
+   "at": "2026-12-08T20:20:26.000Z",
+   "seen": "2026-12-09T05:56:52.245Z"
+  },
   {
    "id": "2026-12-hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p",
    "url": "https://promociones-aereas.com.ar/2026/12/hoteles-riu-all-inclusive-en-punta-cana-con-off-por-noche-en-cuotas-y-tarifa-flexible-ho-p.html",
@@ -999,19 +1012,6 @@
     "amount": 749
    },
    "at": "2026-12-02T18:30:00.000Z",
-   "seen": "2026-12-03T02:43:18.579Z"
-  },
-  {
-   "id": "2026-12-vuelos-directos-a-rio-de-janeiro-con-carry-on-desde-aeroparque-y-opciones-en-cuotas-aerolineas-argentinas-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-rio-de-janeiro-con-carry-on-desde-aeroparque-y-opciones-en-cuotas-aerolineas-argentinas-rt-p.html",
-   "title": "Vuelos Directos a Río de Janeiro 🍹 a partir de U$D 343 con Carry On",
-   "tipo": "vuelo",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 343
-   },
-   "at": "2026-12-02T18:15:00.000Z",
    "seen": "2026-12-03T02:43:18.579Z"
   }
  ]
