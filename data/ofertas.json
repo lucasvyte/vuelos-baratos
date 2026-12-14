@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-13T09:10:46.827Z",
- "checked": "2026-12-13T09:10:46.827Z",
+ "updated": "2026-12-14T01:10:14.805Z",
+ "checked": "2026-12-14T01:10:14.805Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-miami-para-compras-vuelos-directos-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/miami-para-compras-vuelos-directos-con-equipaje-en-bodega-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
+   "title": "¡Miami para compras! 🛍️ Vuelos Directos a partir de U$D 737 🔥",
+   "tipo": "vuelo",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 737
+   },
+   "at": "2026-12-13T20:00:00.000Z",
+   "seen": "2026-12-14T01:10:14.805Z"
+  },
+  {
+   "id": "2026-12-increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-3",
+   "url": "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-3.html",
+   "title": "¡Increíbles tarifas!! Hoteles 3 ⭐ en Maragogi desde U$D 46 🤯 por noche en base doble",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 46
+   },
+   "at": "2026-12-13T19:00:00.000Z",
+   "seen": "2026-12-14T01:10:14.805Z"
+  },
   {
    "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
    "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
@@ -992,29 +1018,6 @@
     "amount": 1059
    },
    "at": "2026-12-09T14:30:00.000Z",
-   "seen": "2026-12-09T21:25:20.835Z"
-  },
-  {
-   "id": "2026-12-con-estos-mini-accesorios-vas-a-viajar-con-la-maxima-comodidad-m",
-   "url": "https://promociones-aereas.com.ar/2026/12/con-estos-mini-accesorios-vas-a-viajar-con-la-maxima-comodidad-m.html",
-   "title": "Con estos Mini accesorios vas a Viajar con la máxima comodidad 👇",
-   "tipo": "nota",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-09T14:07:12.000Z",
-   "seen": "2026-12-09T21:25:20.835Z"
-  },
-  {
-   "id": "2026-12-planazo-vuelos-directos-a-punta-cana-en-seis-cuotas-desde-buenos-aires-arajet-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/planazo-vuelos-directos-a-punta-cana-en-seis-cuotas-desde-buenos-aires-arajet-rt-p.html",
-   "title": "¡PLANAZO! Vuelos Directos a Punta Cana a partir de U$D 613 🌴",
-   "tipo": "vuelo",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 613
-   },
-   "at": "2026-12-09T14:00:00.000Z",
    "seen": "2026-12-09T21:25:20.835Z"
   }
  ]
