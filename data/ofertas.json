@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-17T01:49:55.489Z",
- "checked": "2026-12-17T01:49:55.489Z",
+ "updated": "2026-12-17T10:10:32.275Z",
+ "checked": "2026-12-17T10:10:32.275Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
+   "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
+   "title": "Claves para descubrir y aprovechar todas las promos aéreas",
+   "tipo": "otro",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-17T10:10:32.275Z",
+   "seen": "2026-12-17T10:10:32.275Z"
+  },
   {
    "id": "2026-12-maceio-la-puerta-al-caribe-brasileno-vuelos-directos-desde-buenos-aires-jetsmart-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/maceio-la-puerta-al-caribe-brasileno-vuelos-directos-desde-buenos-aires-jetsmart-rt-p.html",
@@ -1003,19 +1013,6 @@
    },
    "at": "2026-12-14T13:45:00.000Z",
    "seen": "2026-12-14T19:43:38.778Z"
-  },
-  {
-   "id": "2026-12-para-emitir-hoy-vuelos-a-madrid-desde-buenos-aires-avianca-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/para-emitir-hoy-vuelos-a-madrid-desde-buenos-aires-avianca-rt-p.html",
-   "title": "¡Para Emitir Hoy! 🚨 Vuelos a Madrid a partir de U$D 858 desde Buenos Aires 💃",
-   "tipo": "vuelo",
-   "aerolinea": "Avianca",
-   "precio": {
-    "cur": "USD",
-    "amount": 858
-   },
-   "at": "2026-12-14T13:30:00.000Z",
-   "seen": "2026-12-15T15:30:18.779Z"
   }
  ]
 }
