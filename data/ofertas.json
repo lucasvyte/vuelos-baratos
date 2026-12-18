@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-18T05:39:09.486Z",
- "checked": "2026-12-18T05:39:09.486Z",
+ "updated": "2026-12-18T13:04:08.183Z",
+ "checked": "2026-12-18T13:04:08.183Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-hoteles-en-porto-de-galinhas-all-inclusive-o-media-pension-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-porto-de-galinhas-all-inclusive-o-media-pension-ho-p.html",
+   "title": "Hoteles en Porto de Galinhas 🏖️ ¿All Inclusive o Media Pensión? 🔍 desde U$D 128 con opciones en cuotas",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 128
+   },
+   "at": "2026-12-18T12:32:00.000Z",
+   "seen": "2026-12-18T13:04:08.183Z"
+  },
+  {
+   "id": "2026-12-miami-en-cuotas-y-con-equipaje-en-bodega-desde-buenos-aires-delta-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/miami-en-cuotas-y-con-equipaje-en-bodega-desde-buenos-aires-delta-rt-p.html",
+   "title": "Miami 🌴 en Cuotas y con Equipaje en Bodega 🛍️ a partir de U$D 828",
+   "tipo": "vuelo",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 828
+   },
+   "at": "2026-12-18T12:15:00.000Z",
+   "seen": "2026-12-18T13:04:08.183Z"
+  },
   {
    "id": "2026-12-descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
@@ -983,32 +1009,6 @@
     "amount": 337
    },
    "at": "2026-12-15T14:30:00.000Z",
-   "seen": "2026-12-15T15:30:18.779Z"
-  },
-  {
-   "id": "2026-12-florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/florianopolis-desde-aeroparque-vuelos-directos-jetsmart-rt-p.html",
-   "title": "Florianópolis desde Aeroparque ✈️ Vuelos Directos a partir de U$D 251",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 251
-   },
-   "at": "2026-12-15T14:15:00.000Z",
-   "seen": "2026-12-15T15:30:18.779Z"
-  },
-  {
-   "id": "2026-12-punta-cana-directo-y-en-cuotas-vuelos-desde-buenos-aires-arajet-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/punta-cana-directo-y-en-cuotas-vuelos-desde-buenos-aires-arajet-rt-p.html",
-   "title": "¡Hermoso! Vuelos Directos a Punta Cana a partir de U$D 628 🌴",
-   "tipo": "vuelo",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 628
-   },
-   "at": "2026-12-15T13:45:00.000Z",
    "seen": "2026-12-15T15:30:18.779Z"
   }
  ]
