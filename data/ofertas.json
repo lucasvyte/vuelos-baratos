@@ -1,12 +1,113 @@
 {
- "updated": "2026-12-19T09:27:35.123Z",
- "checked": "2026-12-19T09:27:35.123Z",
+ "updated": "2026-12-19T17:12:38.755Z",
+ "checked": "2026-12-19T17:12:38.755Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-hoteles-all-inclusive-en-bayahibe-o-la-romana-con-descuento-en-un-pago-o-cuotas-ho-p-3",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-all-inclusive-en-bayahibe-o-la-romana-con-descuento-en-un-pago-o-cuotas-ho-p-3.html",
+   "title": "¡Bajaron de Precio! Hoteles All Inclusive en Bayahíbe o La Romana desde U$D 334 con descuento en un pago o hasta 3 cuotas 🌴",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 334
+   },
+   "at": "2026-12-19T15:31:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-morro-de-san-pablo-re-ga-la-do-paquetes-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-latam",
+   "url": "https://promociones-aereas.com.ar/2026/12/morro-de-san-pablo-re-ga-la-do-paquetes-desde-bs-as-por-persona-en-base-doble-triple-o-cuadruple-latam.html",
+   "title": "Morro de San Pablo RE-GA-LA-DO: Paquetes a partir de U$D 637 💣💣 desde Bs. As. por persona en base doble, triple o cuádruple",
+   "tipo": "otro",
+   "aerolinea": "LATAM",
+   "precio": {
+    "cur": "USD",
+    "amount": 637
+   },
+   "at": "2026-12-19T15:15:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-una-locura-vuelos-a-miami-con-carry-on-desde-buenos-aires-en-primavera-de-alla-copa-airlines-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/una-locura-vuelos-a-miami-con-carry-on-desde-buenos-aires-en-primavera-de-alla-copa-airlines-rt-p.html",
+   "title": "¡Una Locura! 🔥🔥Vuelos a MIAMI a partir de U$D 677 con Carry On",
+   "tipo": "vuelo",
+   "aerolinea": "Copa",
+   "precio": {
+    "cur": "USD",
+    "amount": 677
+   },
+   "at": "2026-12-19T15:00:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-arajet-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-arajet-pa-p.html",
+   "title": "¡Paquetes a Bayahibe 🌴 ! A partir de U$D 1.091🔥 Hotel All Inclusive + Vuelos Directos, por persona en base doble ¡También base single, triple y cuádruple!",
+   "tipo": "paquete",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 1091
+   },
+   "at": "2026-12-19T14:30:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-verano-en-ubatuba-o-guaruja-vuelos-directos-a-san-pablo-con-full-equipaje-desde-bs-as-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/verano-en-ubatuba-o-guaruja-vuelos-directos-a-san-pablo-con-full-equipaje-desde-bs-as-ho-p.html",
+   "title": "¿Verano en Ubatuba o Guarujá? Vuelos Directos a San Pablo a partir de U$D 300 🎉 con Full Equipaje desde Bs. As.",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 300
+   },
+   "at": "2026-12-19T14:18:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-ultimo-dia-asistencia-al-viajero-off-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-av-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/ultimo-dia-asistencia-al-viajero-off-tanto-en-coberturas-anuales-como-diarias-y-con-cuotas-av-p.html",
+   "title": "¡Último día! 📆 Asistencia al Viajero con hasta 68 % OFF tanto en coberturas Anuales como Diarias y con cuotas sin Interés 🥳",
+   "tipo": "asistencia",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-19T14:00:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-cordoba-festival-jesus-maria-cosquin-cosquin-rock-descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/cordoba-festival-jesus-maria-cosquin-cosquin-rock-descuentos-en-vuelos-nacionales-argentina-jetsmart-rt-p.html",
+   "title": "Hasta $80.000 de Regalo en Vuelos para viajar a Córdoba ✈️",
+   "tipo": "vuelo",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "ARS",
+    "amount": 80000
+   },
+   "at": "2026-12-19T13:44:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
+  {
+   "id": "2026-12-verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/verano-en-arraial-do-cabo-paquetes-vuelos-directos-alojamiento-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "title": "Verano en Arraial Do Cabo 🪸 Paquetes a partir de U$D 396 🔥 Vuelos Directos + Alojamiento por persona en base doble -también en base single, triple y cuádrupl…",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 396
+   },
+   "at": "2026-12-19T13:30:00.000Z",
+   "seen": "2026-12-19T17:12:38.755Z"
+  },
   {
    "id": "2026-12-rio-desde-cordoba-vuelos-directos-en-tres-cuotas-jetsmart-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/rio-desde-cordoba-vuelos-directos-en-tres-cuotas-jetsmart-rt-p.html",
@@ -920,104 +1021,6 @@
     "amount": 598
    },
    "at": "2026-12-16T18:30:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-las-mejores-valijas-y-sus-accesorios-fundamentales-son-estos-m",
-   "url": "https://promociones-aereas.com.ar/2026/12/las-mejores-valijas-y-sus-accesorios-fundamentales-son-estos-m.html",
-   "title": "Las mejores Valijas y sus 4 accesorios fundamentales son estos 👇 🧳",
-   "tipo": "nota",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-16T18:15:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-hoteles-en-natal-frente-a-la-playa-con-descuento-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-natal-frente-a-la-playa-con-descuento-ho-p.html",
-   "title": "Hoteles 4 ⭐ en Natal desde U$D 74 frente a la playa 🏖️ con descuento y opciones All Inclusive",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 74
-   },
-   "at": "2026-12-16T18:01:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vacaciones-en-florianopolis-vuelos-directos-desde-aeroparque-hasta-en-cuotas-jetsmart-rt-p.html",
-   "title": "Vacaciones en Florianópolis ✈️ Vuelos Directos desde U$D 243",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 243
-   },
-   "at": "2026-12-16T17:45:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-paraiso-caribeno-vuelos-a-los-cabos-con-carry-on-desde-buenos-aires-copa-airlines-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/paraiso-caribeno-vuelos-a-los-cabos-con-carry-on-desde-buenos-aires-copa-airlines-rt-p.html",
-   "title": "Paraíso Caribeño 😍 Vuelos a Los Cabos a partir de U$D 834 🔥",
-   "tipo": "vuelo",
-   "aerolinea": "Copa",
-   "precio": {
-    "cur": "USD",
-    "amount": 834
-   },
-   "at": "2026-12-16T17:15:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-excelente-tarifa-a-los-angeles-vuelos-desde-bs-as-delta-airlines-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/excelente-tarifa-a-los-angeles-vuelos-desde-bs-as-delta-airlines-rt-p.html",
-   "title": "Excelente Tarifa a Los Ángeles 💫 : Vuelos a partir de U$D 828 desde Bs. As.",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 828
-   },
-   "at": "2026-12-16T17:01:21.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/vola-a-bali-indonesia-desde-san-pablo-con-equipajes-despachados-turkish-airlines-rt-p.html",
-   "title": "Volá a Bali, Indonesia 🪷 a partir de U$D 1.720 desde San Pablo 🧘‍♀️ con 2 Equipajes Despachados",
-   "tipo": "vuelo",
-   "aerolinea": "Turkish Airlines",
-   "precio": {
-    "cur": "USD",
-    "amount": 1720
-   },
-   "at": "2026-12-16T17:00:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/viaja-a-florianopolis-paquetes-vuelos-directos-y-hotel-desde-buenos-aires-jetsmart-pa-p.html",
-   "title": "¡Viajá a Florianópolis 🏖️ ! Paquetes a partir de U$D 333 🔥Vuelos Directos y Hotel -por persona en base doble- Desde Buenos Aires.",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 333
-   },
-   "at": "2026-12-16T16:45:00.000Z",
-   "seen": "2026-12-16T19:31:37.519Z"
-  },
-  {
-   "id": "2026-12-grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/grand-palladium-imbassai-all-inclusive-off-descuento-en-un-pago-ho-p.html",
-   "title": "Hoteles Grand Palladium Imbassaí All Inclusive tiene hasta 38 % de descuento y opciones en cuotas 🤯",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-16T16:25:00.000Z",
    "seen": "2026-12-16T19:31:37.519Z"
   }
  ]
