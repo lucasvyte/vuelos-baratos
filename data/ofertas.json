@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-20T19:25:07.354Z",
- "checked": "2026-12-20T19:25:07.354Z",
+ "updated": "2026-12-21T00:31:56.395Z",
+ "checked": "2026-12-21T00:31:56.395Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-arajet-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hermoso-paquetes-a-punta-cana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-triple-arajet-pa-p.html",
+   "title": "¡Hermoso! Paquetes a Punta Cana 🌴 a partir de U$D 1.026 🔥 Hotel All Inclusive y Vuelos Directos, por persona en base triple ¡También en base doble y single!",
+   "tipo": "paquete",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 1026
+   },
+   "at": "2026-12-20T20:30:00.000Z",
+   "seen": "2026-12-21T00:31:56.395Z"
+  },
+  {
+   "id": "2026-12-ano-nuevo-en-rio-de-janeiro-vuelos-para-disfrutar-del-reveillon-de-copacabana-jetsmart-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/ano-nuevo-en-rio-de-janeiro-vuelos-para-disfrutar-del-reveillon-de-copacabana-jetsmart-rt-p.html",
+   "title": "Año Nuevo en Río de Janeiro 🎆 Vuelos a partir de U$D 626",
+   "tipo": "vuelo",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 626
+   },
+   "at": "2026-12-20T20:00:00.000Z",
+   "seen": "2026-12-21T00:31:56.395Z"
+  },
   {
    "id": "2026-12-increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-4",
    "url": "https://promociones-aereas.com.ar/2026/12/increibles-tarifas-hoteles-en-maragogi-por-noche-en-base-doble-ho-p-4.html",
@@ -992,32 +1018,6 @@
     "amount": 467
    },
    "at": "2026-12-16T20:30:00.000Z",
-   "seen": "2026-12-17T01:49:55.489Z"
-  },
-  {
-   "id": "2026-12-hotel-mabu-thermas-grand-resort-foz-de-iguazu-por-noche-para-dos-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hotel-mabu-thermas-grand-resort-foz-de-iguazu-por-noche-para-dos-ho-p.html",
-   "title": "Hotel Mabu Thermas Grand Resort - Foz de Iguazú 5 ⭐ 🌴 desde U$D 139 por noche para dos 🏖️",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 139
-   },
-   "at": "2026-12-16T20:14:00.000Z",
-   "seen": "2026-12-17T01:49:55.489Z"
-  },
-  {
-   "id": "2026-12-relax-en-punta-cana-vuelos-directos-desde-buenos-aires-arajet-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/relax-en-punta-cana-vuelos-directos-desde-buenos-aires-arajet-rt-p.html",
-   "title": "Relax en Punta Cana 🧘🏼 Vuelos Directos a partir de U$D 668🌴",
-   "tipo": "vuelo",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 668
-   },
-   "at": "2026-12-16T20:01:00.000Z",
    "seen": "2026-12-17T01:49:55.489Z"
   }
  ]
