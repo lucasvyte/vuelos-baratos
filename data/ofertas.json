@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-24T18:59:10.320Z",
- "checked": "2026-12-24T18:59:10.320Z",
+ "updated": "2026-12-25T01:28:39.933Z",
+ "checked": "2026-12-25T01:28:39.933Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-buzios-regalado-paquetes-desde-bs-as-gol-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/buzios-regalado-paquetes-desde-bs-as-gol-pa-p.html",
+   "title": "Búzios Regalado 🎁 : Paquetes a partir de U$D 371 💣💣 desde Bs. As.",
+   "tipo": "paquete",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 371
+   },
+   "at": "2026-12-24T20:04:42.000Z",
+   "seen": "2026-12-25T01:28:39.933Z"
+  },
+  {
+   "id": "2026-12-super-paquetes-a-rio-en-copabacana-leblon-barra-o-ipanema-desde-bs-as-por-persona-en-base-doble-gol-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/super-paquetes-a-rio-en-copabacana-leblon-barra-o-ipanema-desde-bs-as-por-persona-en-base-doble-gol-pa-p.html",
+   "title": "Súper Paquetes a Río en Copabacana, Leblon, Barra o Ipanema a partir de U$D 498 🔥🔥 desde Bs. As. por persona en base doble",
+   "tipo": "paquete",
+   "aerolinea": "GOL",
+   "precio": {
+    "cur": "USD",
+    "amount": 498
+   },
+   "at": "2026-12-24T19:42:11.000Z",
+   "seen": "2026-12-25T01:28:39.933Z"
+  },
   {
    "id": "2026-12-paraiso-mexicano-paquetes-a-holbox-vuelos-directos-con-carry-on-y-hotel-a-pasos-de-la-playa-desde-buenos-aires-a",
    "url": "https://promociones-aereas.com.ar/2026/12/paraiso-mexicano-paquetes-a-holbox-vuelos-directos-con-carry-on-y-hotel-a-pasos-de-la-playa-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
@@ -989,32 +1015,6 @@
     "amount": 419
    },
    "at": "2026-12-21T19:45:00.000Z",
-   "seen": "2026-12-21T21:11:08.472Z"
-  },
-  {
-   "id": "2026-12-madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/madrid-londres-desde-buenos-aires-latam-iberia-ryanair-md-p-md-p.html",
-   "title": "¡¿Qué?! 😮 Madrid + Londres a partir de U$D 1.071 desde Buenos Aires 🌎✈️",
-   "tipo": "vuelo",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 1071
-   },
-   "at": "2026-12-21T19:30:00.000Z",
-   "seen": "2026-12-21T21:11:08.472Z"
-  },
-  {
-   "id": "2026-12-tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-la",
-   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-alojamiento-por-persona-en-base-doble-desde-buenos-aires-latam-pa-p.html",
-   "title": "Tremendos Paquetes a Arraial Do Cabo 🪸 a partir de U$D 380 🔥 Vuelos Directos + Alojamiento, por persona en base doble -también en base single, triple y cuádr…",
-   "tipo": "paquete",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 380
-   },
-   "at": "2026-12-21T19:00:00.000Z",
    "seen": "2026-12-21T21:11:08.472Z"
   }
  ]
