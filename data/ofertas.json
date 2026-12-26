@@ -1,12 +1,22 @@
 {
- "updated": "2026-12-25T18:52:08.258Z",
- "checked": "2026-12-25T18:52:08.258Z",
+ "updated": "2026-12-26T01:24:16.983Z",
+ "checked": "2026-12-26T01:24:16.983Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
+   "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
+   "title": "Claves para descubrir y aprovechar todas las promos aéreas",
+   "tipo": "otro",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-26T01:24:16.983Z",
+   "seen": "2026-12-26T01:24:16.983Z"
+  },
   {
    "id": "2026-12-paquetes-a-arraial-do-cabo-por-persona-en-base-doble-tambien-en-base-single-triple-y-cuadruple-desde-bs-as-gol-p",
    "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-arraial-do-cabo-por-persona-en-base-doble-tambien-en-base-single-triple-y-cuadruple-desde-bs-as-gol-pa-p.html",
@@ -1002,19 +1012,6 @@
     "amount": 524
    },
    "at": "2026-12-22T13:45:00.000Z",
-   "seen": "2026-12-23T01:29:47.362Z"
-  },
-  {
-   "id": "2026-12-descuento-en-vuelos-internacionales-desde-buenos-aires-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/descuento-en-vuelos-internacionales-desde-buenos-aires-rt-p.html",
-   "title": "Hasta U$D 200 de Descuento en Vuelos Internacionales desde Buenos Aires ✈️🤑",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 200
-   },
-   "at": "2026-12-22T13:30:00.000Z",
    "seen": "2026-12-23T01:29:47.362Z"
   }
  ]
