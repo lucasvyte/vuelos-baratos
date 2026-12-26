@@ -1,12 +1,61 @@
 {
- "updated": "2026-12-26T10:22:25.751Z",
- "checked": "2026-12-26T10:22:25.751Z",
+ "updated": "2026-12-26T17:45:44.105Z",
+ "checked": "2026-12-26T17:45:44.105Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p.html",
+   "title": "Más de U$D 300 OFF para All Inclusive 5 ⭐ Oasis en destinos de México con el cupón MSOASISZEN26",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 300
+   },
+   "at": "2026-12-26T15:55:46.000Z",
+   "seen": "2026-12-26T17:45:44.105Z"
+  },
+  {
+   "id": "2026-12-escapate-a-miami-y-disfruta-de-sus-playas-vuelos-con-carry-on-desde-buenos-aires-avianca-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/escapate-a-miami-y-disfruta-de-sus-playas-vuelos-con-carry-on-desde-buenos-aires-avianca-rt-p.html",
+   "title": "¡Escapate a Miami! 😎 🏖️ Vuelos desde U$D 704 con Carry On",
+   "tipo": "vuelo",
+   "aerolinea": "Avianca",
+   "precio": {
+    "cur": "USD",
+    "amount": 704
+   },
+   "at": "2026-12-26T14:30:00.000Z",
+   "seen": "2026-12-26T17:45:44.105Z"
+  },
+  {
+   "id": "2026-12-vacaciones-familiares-con-esta-asistencia-al-viajero-los-adultos-tienen-off-y-los-menores-son-gratis-av-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/vacaciones-familiares-con-esta-asistencia-al-viajero-los-adultos-tienen-off-y-los-menores-son-gratis-av-p.html",
+   "title": "¿Vacaciones Familiares? 👨‍👩‍👧‍👦 ¡Con esta Asistencia al Viajero los adultos tienen hasta 60 % OFF y los menores SON GRATIS! 🤯 Y 10 % Extra en un Pago o 3…",
+   "tipo": "asistencia",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-26T14:00:00.000Z",
+   "seen": "2026-12-26T17:45:44.105Z"
+  },
+  {
+   "id": "2026-12-vuelos-directos-a-madrid-desde-buenos-aires-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-madrid-desde-buenos-aires-rt-p.html",
+   "title": "Vuelos Directos a Madrid a partir de U$D 1.129 desde Buenos Aires 👠🌹",
+   "tipo": "vuelo",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 1129
+   },
+   "at": "2026-12-26T13:30:00.000Z",
+   "seen": "2026-12-26T17:45:44.105Z"
+  },
   {
    "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
    "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
@@ -964,55 +1013,6 @@
    },
    "at": "2026-12-22T14:45:00.000Z",
    "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-hoteles-nickelodeon-en-riviera-maya-punta-cana-o-negril-aplicando-el-cupon-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-nickelodeon-en-riviera-maya-punta-cana-o-negril-aplicando-el-cupon-ho-p.html",
-   "title": "Hoteles Nickelodeon tienen U$D 300 OFF 🔥🔥 en Riviera Maya, Punta Cana o Negril 🏨 aplicando el cupón KARISMAOFF26",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 300
-   },
-   "at": "2026-12-22T14:29:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-go",
-   "url": "https://promociones-aereas.com.ar/2026/12/sin-planes-para-el-verano-vuelos-directos-a-florianopolis-diciembre-enero-febrero-desde-buenos-aires-jetsmart-gol-rt-p.html",
-   "title": "Vuelos Directos a Florianópolis en Verano ✈️ a partir U$D 336",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 336
-   },
-   "at": "2026-12-22T14:15:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-hoteles-en-buenos-aires-para-el-finde-xl-de-marzo-disponibilidad-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-buenos-aires-para-el-finde-xl-de-marzo-disponibilidad-ho-p.html",
-   "title": "Hoteles en Buenos Aires 🛎️ para ver al Papa en Noviembre ⛪ Disponibilidad y diferentes opciones",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-22T14:00:00.000Z",
-   "seen": "2026-12-23T01:29:47.362Z"
-  },
-  {
-   "id": "2026-12-finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/finde-largo-en-buzios-paquetes-vuelos-y-hotel-por-persona-en-base-doble-desde-buenos-aires-latam-jetsmart-pa-p.html",
-   "title": "¡Finde Largo en Búzios 😎 ! Paquetes a partir de U$D 524 🔥 Vuelos y Hotel 🏖️ , por persona en base doble -también en base single, triple y cuádruple- Desde B…",
-   "tipo": "paquete",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 524
-   },
-   "at": "2026-12-22T13:45:00.000Z",
-   "seen": "2026-12-23T01:29:47.362Z"
   }
  ]
 }
