@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-27T13:41:44.507Z",
- "checked": "2026-12-27T13:41:44.507Z",
+ "updated": "2026-12-27T19:53:42.704Z",
+ "checked": "2026-12-27T19:53:42.704Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-porto-seguro-a-precio-increible-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/porto-seguro-a-precio-increible-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
+   "title": "¡Porto Seguro a precio increíble! 🤩 Vuelos desde U$D 367 con Carry On",
+   "tipo": "vuelo",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 367
+   },
+   "at": "2026-12-27T19:01:00.000Z",
+   "seen": "2026-12-27T19:53:42.704Z"
+  },
+  {
+   "id": "2026-12-asistencia-al-viajero-por-un-ano-te-contamos-como-conseguirla-con-este-triple-descuento-av-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/asistencia-al-viajero-por-un-ano-te-contamos-como-conseguirla-con-este-triple-descuento-av-p.html",
+   "title": "¡Asistencia al Viajero POR UN AÑO a partir de AR$ 200.189 finales! 🫨 Te contamos como conseguirla con este TRIPLE Descuento 🚑",
+   "tipo": "asistencia",
+   "aerolinea": "",
+   "precio": {
+    "cur": "ARS",
+    "amount": 200189
+   },
+   "at": "2026-12-27T18:00:00.000Z",
+   "seen": "2026-12-27T19:53:42.704Z"
+  },
   {
    "id": "2026-12-off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p",
    "url": "https://promociones-aereas.com.ar/2026/12/off-para-all-inclusive-oasis-en-destinos-de-mexico-con-el-cupon-ho-p.html",
@@ -986,32 +1012,6 @@
     "amount": 150
    },
    "at": "2026-12-22T15:30:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-viaje-a-maragogi-y-porto-de-galinhas-vuelos-a-recife-con-carry-on-desde-buenos-aires-jetsmart-gol-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/viaje-a-maragogi-y-porto-de-galinhas-vuelos-a-recife-con-carry-on-desde-buenos-aires-jetsmart-gol-rt-p.html",
-   "title": "Viaje a Maragogi: Vuelos a Recife 🌊 desde U$D 446 con Carry",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 446
-   },
-   "at": "2026-12-22T15:00:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-pagalo-en-cuotas-arajet-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-bayahibe-hotel-all-inclusive-vuelos-directos-por-persona-en-base-doble-pagalo-en-cuotas-arajet-pa-p.html",
-   "title": "¡Paquetes a Bayahibe 🌴 ! A partir de U$D 1.106🔥 Hotel All Inclusive + Vuelos Directos, por persona en base doble ¡Pagalo en cuotas 😉 !",
-   "tipo": "paquete",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 1106
-   },
-   "at": "2026-12-22T14:45:00.000Z",
    "seen": "2026-12-22T19:28:42.491Z"
   }
  ]
