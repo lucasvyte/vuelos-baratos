@@ -1,12 +1,51 @@
 {
- "updated": "2026-12-27T19:53:42.704Z",
- "checked": "2026-12-27T19:53:42.704Z",
+ "updated": "2026-12-28T01:23:29.303Z",
+ "checked": "2026-12-28T01:23:29.303Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2026-12-excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/excelentes-paquetes-a-maragogi-vuelos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "title": "Excelentes Paquetes a Maragogi 🏖️ a partir de U$D 435🔥 Vuelos y Hotel Con Desayuno, por persona en base doble -también en base single, triple y cuádruple- De…",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 435
+   },
+   "at": "2026-12-27T20:30:00.000Z",
+   "seen": "2026-12-28T01:23:29.303Z"
+  },
+  {
+   "id": "2026-12-aruba-imperdible-paquetes-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p-2",
+   "url": "https://promociones-aereas.com.ar/2026/12/aruba-imperdible-paquetes-vuelos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p-2.html",
+   "title": "¡Aruba 🦩 Imperdible! Paquetes a partir de U$D 953 🔥 Vuelos con Carry on y Alojamiento -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 953
+   },
+   "at": "2026-12-27T20:00:00.000Z",
+   "seen": "2026-12-28T01:23:29.303Z"
+  },
+  {
+   "id": "2026-12-paquetes-a-porto-de-galinhas-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/paquetes-a-porto-de-galinhas-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-jetsmart-pa-p.html",
+   "title": "Paquetes a Porto de Galinhas 🏖️ a partir de U$D 476 🔥 Vuelos Directos y Hotel con Desayuno -por persona en base doble- Desde Buenos Aires.",
+   "tipo": "paquete",
+   "aerolinea": "JetSMART",
+   "precio": {
+    "cur": "USD",
+    "amount": 476
+   },
+   "at": "2026-12-27T19:30:00.000Z",
+   "seen": "2026-12-28T01:23:29.303Z"
+  },
   {
    "id": "2026-12-porto-seguro-a-precio-increible-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/porto-seguro-a-precio-increible-vuelos-directos-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p.html",
@@ -973,45 +1012,6 @@
    "aerolinea": "",
    "precio": null,
    "at": "2026-12-22T16:15:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-alquiler-de-autos-en-mendoza-bariloche-salta-iguazu-o-buenos-aires-au-p-3",
-   "url": "https://promociones-aereas.com.ar/2026/12/alquiler-de-autos-en-mendoza-bariloche-salta-iguazu-o-buenos-aires-au-p-3.html",
-   "title": "Alquiler de Autos en Mendoza, Bariloche, Salta, Iguazú o Buenos Aires a partir de AR$ 48.000 🧉 🚙",
-   "tipo": "otro",
-   "aerolinea": "",
-   "precio": {
-    "cur": "ARS",
-    "amount": 48000
-   },
-   "at": "2026-12-22T16:02:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-locura-paquetes-a-aruba-vuelos-directos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/locura-paquetes-a-aruba-vuelos-directos-con-carry-on-y-alojamiento-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
-   "title": "¡Locura! Paquetes a Aruba 🦩 a partir de U$D 836 🔥 Vuelos Directos con Carry on y Alojamiento, por persona en base cuádruple -también en base single, doble y…",
-   "tipo": "paquete",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 836
-   },
-   "at": "2026-12-22T15:45:00.000Z",
-   "seen": "2026-12-22T19:28:42.491Z"
-  },
-  {
-   "id": "2026-12-off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/off-para-vuelos-por-sudamerica-aerolineas-argentinas-rt-p.html",
-   "title": "¡Hermoso! 🏔️ Hasta U$D 150 OFF para Vuelos por Sudamérica 🦙",
-   "tipo": "vuelo",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 150
-   },
-   "at": "2026-12-22T15:30:00.000Z",
    "seen": "2026-12-22T19:28:42.491Z"
   }
  ]
