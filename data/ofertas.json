@@ -1,12 +1,183 @@
 {
- "updated": "2026-12-30T17:10:27.679Z",
- "checked": "2026-12-30T17:10:27.679Z",
+ "updated": "2026-12-30T23:49:13.114Z",
+ "checked": "2026-12-30T23:49:13.114Z",
  "ok": true,
  "source": {
   "name": "Promociones Aéreas",
   "url": "https://promociones-aereas.com.ar/"
  },
  "items": [
+  {
+   "id": "2024-06-consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c",
+   "url": "https://promociones-aereas.com.ar/2024/06/consejos-tip-y-sugerencias-para-conseguir-vuelos-baratos-c.html",
+   "title": "Claves para descubrir y aprovechar todas las promos aéreas",
+   "tipo": "otro",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T23:49:13.114Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-mejores-promos-de-hoteles-del-2026-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/mejores-promos-de-hoteles-del-2026-ho-p.html",
+   "title": "Mejores Promos de Hoteles del 2026 🛎️ Ranking y Descuentos 🎉",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T20:15:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-los-mejores-vuelos-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/los-mejores-vuelos-rt-p.html",
+   "title": "¡Estos fueron los Mejores Vuelos que encontramos para vos este 2026! 🎉🛩️",
+   "tipo": "vuelo",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T20:00:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-modo-promos-mira-los-paquetes-mas-elegidos-que-encontramos-a-destinos-sonados-durante-el-ano-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/modo-promos-mira-los-paquetes-mas-elegidos-que-encontramos-a-destinos-sonados-durante-el-ano-pa-p.html",
+   "title": "2026 en Modo Promos ✈️ Mirá los Paquetes más elegidos que encontramos a destinos soñados durante el año ❤️‍🔥",
+   "tipo": "paquete",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T19:45:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-actividades-imperdibles-en-nueva-york-que-tenes-que-reservar-para-tu-proximo-viaje-ac-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/actividades-imperdibles-en-nueva-york-que-tenes-que-reservar-para-tu-proximo-viaje-ac-p.html",
+   "title": "8 Actividades Imperdibles en Nueva York 🗽 que tenes que reservar para tu próximo Viaje 🍎",
+   "tipo": "actividad",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T19:30:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-playa-sonada-paquetes-a-holbox-vuelos-directos-con-carry-on-y-hotel-a-pasos-de-la-playa-desde-buenos-aires-aerol",
+   "url": "https://promociones-aereas.com.ar/2026/12/playa-sonada-paquetes-a-holbox-vuelos-directos-con-carry-on-y-hotel-a-pasos-de-la-playa-desde-buenos-aires-aerolineas-argentinas-pa-p.html",
+   "title": "¡Playa Soñada 🏝️ ! Paquetes a Holbox a partir de U$D 794 🔥 Vuelos Directos con Carry on y Hotel a pasos de la Playa 🏖️ -por persona en base doble- Desde Bue…",
+   "tipo": "paquete",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 794
+   },
+   "at": "2026-12-30T19:00:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-ultimas-horas-vuelos-al-caribe-y-miami-con-descuento-aerolineas-argentinas-rt-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/ultimas-horas-vuelos-al-caribe-y-miami-con-descuento-aerolineas-argentinas-rt-p.html",
+   "title": "¡Últimas horas! 🚨 Vuelos al Caribe y Miami con Hasta U$D 90 OFF",
+   "tipo": "vuelo",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 90
+   },
+   "at": "2026-12-30T18:45:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-dale-un-upgrade-a-tu-viaje-con-estas-valijas-y-sus-accesorios-m",
+   "url": "https://promociones-aereas.com.ar/2026/12/dale-un-upgrade-a-tu-viaje-con-estas-valijas-y-sus-accesorios-m.html",
+   "title": "Dale un upgrade a tu Viaje con 🧳 estas Valijas y sus accesorios ✈️",
+   "tipo": "nota",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T18:30:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-hotel-solo-para-adultos-en-riviera-maya-el-dorado-casitas-royale-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hotel-solo-para-adultos-en-riviera-maya-el-dorado-casitas-royale-ho-p.html",
+   "title": "Hotel solo para adultos en Riviera Maya con todo incluido",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T18:25:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-hoteles-en-madrid-lo-mas-barato-en-varias-categorias-con-opciones-de-cuotas-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-madrid-lo-mas-barato-en-varias-categorias-con-opciones-de-cuotas-ho-p.html",
+   "title": "¡Hoteles 4 ⭐ en Madrid desde U$D 63! 💃 lo más barato en varias categorías con opciones de cuotas",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 63
+   },
+   "at": "2026-12-30T18:17:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-hotel-en-playa-del-carmen-frente-al-mar-the-reef-coco-beach-ho-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/hotel-en-playa-del-carmen-frente-al-mar-the-reef-coco-beach-ho-p.html",
+   "title": "Hotel en Playa del Carmen con desayuno desde U$D 200",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 200
+   },
+   "at": "2026-12-30T18:10:15.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-promocion-para-tickets-disney-orlando-reserva-hoy-con-mejor-tarifa-y-planifica-tus-vacaciones-ac-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/promocion-para-tickets-disney-orlando-reserva-hoy-con-mejor-tarifa-y-planifica-tus-vacaciones-ac-p.html",
+   "title": "¡Promoción 2027 para Tickets Disney Orlando! 🎫 Reservá hoy con mejor tarifa y planificá tus vacaciones 🏰",
+   "tipo": "actividad",
+   "aerolinea": "",
+   "precio": null,
+   "at": "2026-12-30T18:00:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-vuelos-directos-a-curazao-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p-2",
+   "url": "https://promociones-aereas.com.ar/2026/12/vuelos-directos-a-curazao-con-carry-on-desde-buenos-aires-aerolineas-argentinas-rt-p-2.html",
+   "title": "¡INCREÍBLE! 🏖️ Vuelos Directos a Curazao a partir de U$D 613",
+   "tipo": "vuelo",
+   "aerolinea": "Aerolíneas Argentinas",
+   "precio": {
+    "cur": "USD",
+    "amount": 613
+   },
+   "at": "2026-12-30T17:45:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-hoteles-en-nueva-york-ubicados-en-manhattan-ho-p-2",
+   "url": "https://promociones-aereas.com.ar/2026/12/hoteles-en-nueva-york-ubicados-en-manhattan-ho-p-2.html",
+   "title": "Hoteles 4 ⭐ en Nueva York desde U$D 100 🏙️ ubicados en Manhattan",
+   "tipo": "hotel",
+   "aerolinea": "",
+   "precio": {
+    "cur": "USD",
+    "amount": 100
+   },
+   "at": "2026-12-30T17:30:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
+  {
+   "id": "2026-12-dominicana-paquetes-a-samana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p",
+   "url": "https://promociones-aereas.com.ar/2026/12/dominicana-paquetes-a-samana-hotel-all-inclusive-y-vuelos-directos-por-persona-en-base-doble-arajet-pa-p.html",
+   "title": "Dominicana 5 ⭐ Paquetes a Samaná 🏝️ a partir de U$D 1.332 🔥 Hotel All Inclusive y Vuelos Directos, por persona en base Doble ¡También base triple y single!",
+   "tipo": "paquete",
+   "aerolinea": "Arajet",
+   "precio": {
+    "cur": "USD",
+    "amount": 1332
+   },
+   "at": "2026-12-30T17:15:00.000Z",
+   "seen": "2026-12-30T23:49:13.114Z"
+  },
   {
    "id": "2026-12-malaga-en-temporada-alta-desde-buenos-aires-con-carry-on-incluido-klm-rt-p",
    "url": "https://promociones-aereas.com.ar/2026/12/malaga-en-temporada-alta-desde-buenos-aires-con-carry-on-incluido-klm-rt-p.html",
@@ -815,198 +986,6 @@
    },
    "at": "2026-12-28T16:32:00.000Z",
    "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-estos-son-los-mejores-vuelos-a-europa-para-junio-julio-y-agosto-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/estos-son-los-mejores-vuelos-a-europa-para-junio-julio-y-agosto-rt-p.html",
-   "title": "Tu próximo Vuelo a Europa a partir de U$D 866 en Junio, Julio y Agosto de 2027 🌍⛱️",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 866
-   },
-   "at": "2026-12-28T16:15:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/viaja-a-natal-paquetes-vuelos-directos-y-hotel-en-ponta-negra-desde-buenos-aires-gol-jetsmart-pa-p.html",
-   "title": "Viajá a Natal 🌊 Paquetes a partir de U$D 474 🔥 Vuelos Directos y Hotel en Ponta Negra 🏖️ , por persona en base doble -también en base single, triple y cuádr…",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 474
-   },
-   "at": "2026-12-28T16:00:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-ganas-de-vacaciones-vuelos-a-florianopolis-en-verano-desde-buenos-aires-jetsmart-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/ganas-de-vacaciones-vuelos-a-florianopolis-en-verano-desde-buenos-aires-jetsmart-rt-p.html",
-   "title": "Vuelos a Florianópolis 🌴 en VERANO a partir de U$D 347",
-   "tipo": "vuelo",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 347
-   },
-   "at": "2026-12-28T15:45:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-excelente-all-inclusive-en-porto-de-galinhas-con-muchas-opciones-en-cuotas-ho-p-5",
-   "url": "https://promociones-aereas.com.ar/2026/12/excelente-all-inclusive-en-porto-de-galinhas-con-muchas-opciones-en-cuotas-ho-p-5.html",
-   "title": "¡Excelente! All Inclusive en Porto de Galinhas desde U$D 330 con muchas opciones en cuotas 🏖️",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 330
-   },
-   "at": "2026-12-28T15:35:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-paquetazos-all-inclusive-a-cancun-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/paquetazos-all-inclusive-a-cancun-y-con-vuelo-directo-desde-bs-as-aerolineas-argentinas-pa-p.html",
-   "title": "Paquetazos All Inclusive ⭐ a Cancún y con Vuelo Directo ✈️ a partir de U$D 861 💣 por persona en base cuádruple -también en base single, doble y triple - desde…",
-   "tipo": "paquete",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 861
-   },
-   "at": "2026-12-28T15:15:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-all-inclusive-en-playa-del-carmen-the-fives-beach-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/all-inclusive-en-playa-del-carmen-the-fives-beach-ho-p.html",
-   "title": "All Inclusive en Playa del Carmen desde U$D 275 la noche",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 275
-   },
-   "at": "2026-12-28T15:10:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-aruba-directos-con-carry-on-desde-buenos-aires-copa-airlines-aerolineas-argentinas-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/aruba-directos-con-carry-on-desde-buenos-aires-copa-airlines-aerolineas-argentinas-rt-p.html",
-   "title": "Aruba 🏝️ a partir de U$D 650 🔥🔥o U$D 679 directos con Carry-on desde Buenos Aires 🧳",
-   "tipo": "vuelo",
-   "aerolinea": "Aerolíneas Argentinas",
-   "precio": {
-    "cur": "USD",
-    "amount": 650
-   },
-   "at": "2026-12-28T15:00:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-hotel-en-fortaleza-estrellas-con-desayuno-hotel-diogo-ho-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/hotel-en-fortaleza-estrellas-con-desayuno-hotel-diogo-ho-p.html",
-   "title": "Hotel en Fortaleza 4 ⭐ desde U$D 68 por noche con desayuno",
-   "tipo": "hotel",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 68
-   },
-   "at": "2026-12-28T14:56:20.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-paquetes-a-arraial-do-cabo-vuelos-directos-y-hotel-con-desayuno-desde-buenos-aires-gol-pa-p.html",
-   "title": "Tremendos Paquetes a Arraial Do Cabo 🪸 a partir de U$D 380 🔥 Vuelos Directos y Hotel con Desayuno, por persona en base doble ¡También en base single, triple…",
-   "tipo": "paquete",
-   "aerolinea": "GOL",
-   "precio": {
-    "cur": "USD",
-    "amount": 380
-   },
-   "at": "2026-12-28T14:45:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-promo-de-ano-nuevo-asistencia-al-viajero-gratis-para-menores-av-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/promo-de-ano-nuevo-asistencia-al-viajero-gratis-para-menores-av-p.html",
-   "title": "¡Promo de Año Nuevo! 💫🎄 Asistencia al Viajero GRATIS para menores y con hasta 50 % OFF + 20 % Extra con Cupón + 10 % de Descuento en un Pago 🎁🎀",
-   "tipo": "asistencia",
-   "aerolinea": "",
-   "precio": null,
-   "at": "2026-12-28T14:30:00.000Z",
-   "seen": "2026-12-28T22:46:25.927Z"
-  },
-  {
-   "id": "2026-12-para-emitir-ya-vuelos-directos-a-punta-cana-pagos-en-cuotas-desde-buenos-aires-arajet-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/para-emitir-ya-vuelos-directos-a-punta-cana-pagos-en-cuotas-desde-buenos-aires-arajet-rt-p.html",
-   "title": "¡Para Emitir YA! 📣 Vuelos Directos a Punta Cana a partir de U$D 599",
-   "tipo": "vuelo",
-   "aerolinea": "Arajet",
-   "precio": {
-    "cur": "USD",
-    "amount": 599
-   },
-   "at": "2026-12-28T14:15:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-lindos-paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-desde-buenos-aires-gol-je",
-   "url": "https://promociones-aereas.com.ar/2026/12/lindos-paquetes-rio-de-janeiro-vuelos-directos-y-hotel-con-desayuno-en-buena-ubicacion-desde-buenos-aires-gol-jetsmart-pa-p.html",
-   "title": "Lindos Paquetes Rio de Janeiro 🪇 a partir de U$D 462 🔥 Vuelos Directos y Hotel con Desayuno en buena ubicación, por persona en base doble -también en base si…",
-   "tipo": "paquete",
-   "aerolinea": "JetSMART",
-   "precio": {
-    "cur": "USD",
-    "amount": 462
-   },
-   "at": "2026-12-28T14:00:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/madrid-desde-buenos-aires-opciones-en-verano-de-alla-avianca-rt-p.html",
-   "title": "Madrid a partir de U$D 866 desde Buenos Aires 👠 ¡opciones en Verano de allá! 😎",
-   "tipo": "vuelo",
-   "aerolinea": "Avianca",
-   "precio": {
-    "cur": "USD",
-    "amount": 866
-   },
-   "at": "2026-12-28T13:45:00.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-auckland-desde-bs-as-latam-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/auckland-desde-bs-as-latam-rt-p.html",
-   "title": "Auckland a partir de U$D 1.262 desde Bs. As.",
-   "tipo": "vuelo",
-   "aerolinea": "LATAM",
-   "precio": {
-    "cur": "USD",
-    "amount": 1262
-   },
-   "at": "2026-12-28T13:33:18.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
-  },
-  {
-   "id": "2026-12-tremendos-vuelos-a-washington-desde-bs-as-delta-airlines-rt-p",
-   "url": "https://promociones-aereas.com.ar/2026/12/tremendos-vuelos-a-washington-desde-bs-as-delta-airlines-rt-p.html",
-   "title": "Tremendos Vuelos a Washington a partir de U$D 713 desde Bs. As. 🧳",
-   "tipo": "vuelo",
-   "aerolinea": "",
-   "precio": {
-    "cur": "USD",
-    "amount": 713
-   },
-   "at": "2026-12-28T13:18:41.000Z",
-   "seen": "2026-12-29T07:27:05.697Z"
   }
  ]
 }
